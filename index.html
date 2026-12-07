@@ -167,12 +167,12 @@
       <div class="project-text">
         <h2 class="neo-title">NEO <span class="neo-tag">windows-agent</span></h2>
         <p class="lead neo">Dein KI-Agent direkt auf dem Desktop.</p>
-        <p>NEO ist ein experimenteller KI-Agent für Windows. Er liest deine Mails, plant Termine und bedient auf Wunsch den ganzen PC selbst. Du sprichst mit ihm per Telegram, auch per Sprachnachricht. Er denkt mit Google Gemini oder gratis mit den Microsoft-Modellen, die in Edge eingebaut sind.</p>
+        <p>NEO ist ein experimenteller KI-Agent für Windows. Er liest deine Mails, plant Termine und bedient auf Wunsch den ganzen PC selbst. Du sprichst mit ihm per Telegram, auch per Sprachnachricht. Er denkt mit Google Gemini, entweder mit deinem API-Key oder über Antigravity. Für die Stimme nutzt er die Gemini-Stimmen oder gratis die Microsoft-Stimmen aus Edge.</p>
         <ul class="features">
           <li>Schnittstellen zu Mail- und Kalenderdiensten</li>
           <li>Übernimmt den ganzen PC selbst: <code>Full_Auto</code> &amp; <code>chainless Mode</code></li>
           <li>Per Telegram steuern, per Text oder Sprache</li>
-          <li>Gemini (eigener Key / Antigravity) oder gratis mit den Microsoft-Modellen in Edge</li>
+          <li>Gemini als KI (API-Key oder Antigravity), natürliche Stimme von Gemini oder gratis von Microsoft über Edge</li>
           <li>Lernfähig, mit eigenem RAG-Wissensspeicher</li>
           <li>Windows-Dashboard für alle Einstellungen, One-Click-Installer inkl. MCP-Server</li>
         </ul>
@@ -189,7 +189,9 @@
           <pre class="term-body"><span class="p">PS&gt;</span> neo --version
 <span class="o">NEO by LuTekOps 1.3.0</span>
 <span class="p">PS&gt;</span> neo --backend
-<span class="o accent">gemini | antigravity | edge (gratis)</span>
+<span class="o accent">llm: gemini (api-key | antigravity)</span>
+<span class="p">PS&gt;</span> neo --voice
+<span class="o accent">gemini | edge (gratis)</span>
 <span class="p">PS&gt;</span> neo --status
 <span class="o warn-t">mode: full_auto · chainless · use at your own risk</span><span class="cursor"></span></pre>
         </div>

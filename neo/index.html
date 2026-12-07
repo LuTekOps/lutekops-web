@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#07040d">
   <title>NEO · Windows-Agent · LuTekOps</title>
-  <meta name="description" content="NEO – experimenteller KI-Agent für Windows von LuTekOps. Mail &amp; Kalender, Full_Auto-PC-Steuerung, Telegram mit Sprache, Gemini oder gratis mit den Microsoft-Modellen in Edge, eigenes RAG. Download, Systemanforderungen, SHA-256, Changelog.">
+  <meta name="description" content="NEO – experimenteller KI-Agent für Windows von LuTekOps. Mail &amp; Kalender, Full_Auto-PC-Steuerung, Telegram mit Sprache, Gemini per API-Key oder Antigravity, natürliche Stimmen von Gemini oder gratis von Microsoft über Edge, eigenes RAG. Download, Systemanforderungen, SHA-256, Changelog.">
   <link rel="canonical" href="https://lutekops.ch/neo/">
   <meta property="og:url" content="https://lutekops.ch/neo/">
   <meta property="og:type" content="website">
@@ -32,14 +32,15 @@
   <p class="kicker">// projekt_03 · neo</p>
   <h1 class="neo-title">NEO <span class="neo-tag">windows-agent</span></h1>
   <p class="lead neo">Local Personal PC Agent.</p>
-  <p>NEO ist ein experimenteller KI-Agent für Windows. Er arbeitet mit deinen Mails und deinem Kalender, bedient auf Wunsch den ganzen PC selbst und ist per Telegram erreichbar, auch per Sprache. Als Sprachmodell nutzt er <strong>Google Gemini</strong> (eigener API-Key oder Google Antigravity) oder <strong>gratis die Microsoft-Modelle, die in Edge eingebaut sind</strong>.</p>
+  <p>NEO ist ein experimenteller KI-Agent für Windows. Er arbeitet mit deinen Mails und deinem Kalender, bedient auf Wunsch den ganzen PC selbst und ist per Telegram erreichbar, auch per Sprache. Als KI-Modell nutzt er <strong>Google Gemini</strong>, mit deinem eigenen API-Key oder über Google Antigravity. Für die natürliche Sprache stehen die <strong>Gemini-Stimmen</strong> bereit oder <strong>gratis die Microsoft-Stimmen über Edge</strong>.</p>
 
   <h2>Was NEO kann</h2>
   <ul>
     <li><strong>Mail &amp; Kalender:</strong> Schnittstellen zu verschiedenen Mail- und Kalenderdiensten.</li>
     <li><strong>Volle PC-Steuerung:</strong> Im Modus <code>Full_Auto</code> und im <code>chainless Mode</code> bedient NEO den PC komplett selbst.</li>
     <li><strong>Telegram:</strong> Mit NEO bequem per Telegram chatten, auch per Sprachnachricht.</li>
-    <li><strong>Mehrere Sprachmodelle:</strong> Verschiedene Gemini-Modelle oder kostenlos die Microsoft-Modelle in Edge.</li>
+    <li><strong>KI-Modell:</strong> Gemini per eigenem API-Key oder über Google Antigravity.</li>
+    <li><strong>Natürliche Sprache:</strong> Stimmen von Gemini oder kostenlos die Microsoft-Stimmen über Edge.</li>
     <li><strong>Lernfähig:</strong> eigener RAG-Wissensspeicher, NEO lernt dazu.</li>
     <li><strong>Windows-Dashboard:</strong> Die ganze Bedienung samt allen Einstellungen geht über die GUI.</li>
     <li><strong>One-Click-Installer:</strong> Bringt alles von Haus aus mit, inklusive MCP-Server.</li>
@@ -68,7 +69,8 @@
   <ul>
     <li>Windows 10 oder 11</li>
     <li>Internetverbindung</li>
-    <li>Sprachmodell: ein <strong>Gemini-API-Key</strong> (erhältlich im Google AI Studio), ein Zugang zu <strong>Google Antigravity</strong> <em>oder</em> gratis <strong>Microsoft Edge</strong> mit den eingebauten Microsoft-Modellen</li>
+    <li>KI-Modell: ein <strong>Gemini-API-Key</strong> (erhältlich im Google AI Studio) <em>oder</em> ein Zugang zu <strong>Google Antigravity</strong></li>
+    <li>Für die Stimme optional: <strong>Microsoft Edge</strong> (gratis Microsoft-Stimmen) oder die Gemini-Stimmen</li>
     <li>Optional: ein Telegram-Konto, Zugänge zu deinen Mail- und Kalenderdiensten</li>
   </ul>
 
@@ -79,7 +81,7 @@
       <pre>Get-FileHash .\Neo-Setup-1.3.0.exe -Algorithm SHA256</pre>
       Das Ergebnis muss mit dem SHA-256 oben übereinstimmen. Weicht es ab: <strong>nicht ausführen</strong>.</li>
     <li>Setup starten und dem Assistenten folgen. Der One-Click-Installer bringt alles mit, inklusive MCP-Server.</li>
-    <li>Im Dashboard das Sprachmodell wählen (Gemini-Key, Antigravity oder Edge) und nach Wunsch Telegram, Mail und Kalender verbinden.</li>
+    <li>Im Dashboard Gemini einrichten (API-Key oder Antigravity), die Stimme wählen (Gemini oder Edge) und nach Wunsch Telegram, Mail und Kalender verbinden.</li>
   </ol>
 
   <h3 id="smartscreen">Windows SmartScreen meldet sich?</h3>
@@ -89,7 +91,7 @@
   <p>NEO schickt Daten nur an die Dienste, die <strong>du</strong> verbindest. Diese Daten gehen direkt an den jeweiligen Anbieter:</p>
   <ul>
     <li><strong>Google</strong> (Gemini API / Antigravity): deine Eingaben und der dafür nötige Kontext</li>
-    <li><strong>Microsoft Edge</strong>, wenn du die eingebauten Microsoft-Modelle nutzt</li>
+    <li><strong>Microsoft</strong>, wenn du die Edge-Stimmen nutzt: der Text, der vorgelesen werden soll</li>
     <li><strong>Telegram</strong>: Chat- und Sprachnachrichten zwischen dir und NEO</li>
     <li><strong>Deine Mail- und Kalenderanbieter</strong>: Abruf und Versand in deinem Auftrag</li>
   </ul>
