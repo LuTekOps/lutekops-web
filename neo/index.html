@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#07040d">
   <title>NEO · Windows-Agent · LuTekOps</title>
-  <meta name="description" content="NEO – experimenteller KI-Agent für Windows von LuTekOps. Mail &amp; Kalender, Full_Auto-PC-Steuerung, Telegram mit Sprache, Gemini per API-Key oder Antigravity, natürliche Stimmen von Gemini oder gratis von Microsoft über Edge, eigenes RAG. Download, Systemanforderungen, SHA-256, Changelog.">
+  <meta name="description" content="NEO – experimenteller KI-Agent (Beta) für Windows 11 von LuTekOps. Mail &amp; Kalender, Full_Auto-PC-Steuerung, Telegram mit Sprache, Gemini per API-Key oder Antigravity, natürliche Stimmen von Gemini oder gratis von Microsoft über Edge, eigenes RAG. Download, Systemanforderungen, SHA-256, Changelog.">
   <link rel="canonical" href="https://lutekops.ch/neo/">
   <meta property="og:url" content="https://lutekops.ch/neo/">
   <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="../favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="../assets/img/neo/neo-icon.webp" type="image/webp">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -28,47 +28,82 @@
   <a class="mini-brand" href="../"><img src="../assets/img/logo-round.webp" alt="" width="36" height="36"> <span>LuTekOps</span></a>
   <nav><a href="../#neo">← zurück</a></nav>
 </header>
-<main class="legal">
-  <p class="kicker">// projekt_03 · neo</p>
-  <h1 class="neo-title">NEO <span class="neo-tag">windows-agent</span></h1>
+<main class="legal neo-page">
+  <p class="kicker">// projekt_03 · neo · beta</p>
+  <div class="app-head">
+    <img src="../assets/img/neo/neo-icon.webp" alt="" width="64" height="64">
+    <div>
+      <h1 class="neo-title">NEO <span class="neo-tag">windows-agent · beta</span></h1>
+      <p class="by">Local Control Center · by <span class="glow">LuTekOps</span></p>
+    </div>
+  </div>
   <p class="lead neo">Local Personal PC Agent.</p>
-  <p>NEO ist ein experimenteller KI-Agent für Windows. Er arbeitet mit deinen Mails und deinem Kalender, bedient auf Wunsch den ganzen PC selbst und ist per Telegram erreichbar, auch per Sprache. Als KI-Modell nutzt er <strong>Google Gemini</strong>, mit deinem eigenen API-Key oder über Google Antigravity. Für die natürliche Sprache stehen die <strong>Gemini-Stimmen</strong> bereit oder <strong>gratis die Microsoft-Stimmen über Edge</strong>.</p>
+  <p>NEO ist ein <strong>experimenteller</strong> KI-Agent für Windows 11, im Moment noch eine Beta und Work in Progress. Er arbeitet mit deinen Mails und deinem Kalender, bedient auf Wunsch den ganzen PC selbst und ist per Telegram erreichbar, auch per Sprache. Als KI-Modell nutzt er <strong>Google Gemini</strong>, mit deinem eigenen API-Key oder über Google Antigravity. Für die natürliche Sprache stehen die <strong>Gemini-Stimmen</strong> bereit oder <strong>gratis die Microsoft-Stimmen über Edge</strong>.</p>
+
+  <figure class="shot hero-shot">
+    <a href="../assets/img/neo/tools.webp"><img src="../assets/img/neo/tools-800.webp" srcset="../assets/img/neo/tools-800.webp 800w, ../assets/img/neo/tools.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="862" alt="NEO Control Center: Werkzeugkasten mit 70 Windows- und MCP-Tools, Detailansicht von shell_exec mit Risiko-Stufe HIGH"></a>
+    <figcaption>Werkzeugkasten: 70 Tools, jedes mit Risiko-Stufe und JSON-Schema.</figcaption>
+  </figure>
 
   <h2>Was NEO kann</h2>
   <ul>
-    <li><strong>Mail &amp; Kalender:</strong> Schnittstellen zu verschiedenen Mail- und Kalenderdiensten.</li>
-    <li><strong>Volle PC-Steuerung:</strong> Im Modus <code>Full_Auto</code> und im <code>chainless Mode</code> bedient NEO den PC komplett selbst.</li>
-    <li><strong>Telegram:</strong> Mit NEO bequem per Telegram chatten, auch per Sprachnachricht.</li>
-    <li><strong>KI-Modell:</strong> Gemini per eigenem API-Key oder über Google Antigravity.</li>
+    <li><strong>70 Tools:</strong> Shell und Prozesse, Dateisystem mit Rollback, Windows-UI-Automation, OCR und Vision, Browser (Playwright), Scheduler und Watcher.</li>
+    <li><strong>Mail &amp; Kalender:</strong> Schnittstellen zu Google Workspace sowie weiteren Mail- und Kalenderdiensten, dazu Excel.</li>
+    <li><strong>Telegram:</strong> Mit NEO bequem per Telegram chatten, auch per Sprachnachricht (Whisper STT).</li>
+    <li><strong>KI-Modell:</strong> Gemini per eigenem API-Key oder über Google Antigravity (Modus 1: MCP, Modus 2: Standalone-Chat).</li>
     <li><strong>Natürliche Sprache:</strong> Stimmen von Gemini oder kostenlos die Microsoft-Stimmen über Edge.</li>
-    <li><strong>Lernfähig:</strong> eigener RAG-Wissensspeicher, NEO lernt dazu.</li>
-    <li><strong>Windows-Dashboard:</strong> Die ganze Bedienung samt allen Einstellungen geht über die GUI.</li>
+    <li><strong>Lernfähig:</strong> eigenes Gedächtnis mit lokalem RAG, Fakten und Triggern.</li>
+    <li><strong>Windows-Dashboard:</strong> Die ganze Bedienung samt allen Einstellungen geht über die GUI, mit Live-Monitor, Audit-Log und Telemetrie.</li>
     <li><strong>One-Click-Installer:</strong> Bringt alles von Haus aus mit, inklusive MCP-Server.</li>
   </ul>
+
+  <h2>Vier Stufen Autonomie</h2>
+  <p>Du entscheidest, wie viel NEO selbst darf. Jeder Tool-Call läuft durch eine Policy-Engine. Bei riskanten Aktionen fragt NEO nach, ausser im <code>CHAINLESS</code>-Modus.</p>
+  <ol class="levels" start="0">
+    <li><code>READ_ONLY</code>: nur lesen, nichts verändern.</li>
+    <li><code>SAFE_WRITE</code>: Schreiben innerhalb deiner Safe-Zone.</li>
+    <li><code>FULL_AUTO</code>: bedient den PC selbst, fragt bei HIGH-Risiko nach.</li>
+    <li><code>CHAINLESS</code>: führt <strong>alles</strong> ohne Rückfrage aus. Nur mit ausdrücklicher Bestätigung.</li>
+  </ol>
+  <p>Der <strong>Not-Aus</strong> <code>Ctrl+Alt+Shift+Backspace</code> stoppt NEO jederzeit. Das Audit-Log protokolliert jede Aktion, Secrets werden darin geschwärzt. Das sind Hilfen, <strong>keine Garantie</strong>: Fehlentscheidungen der KI oder Prompt-Injections können trotzdem Schaden anrichten.</p>
+
+  <div class="gallery">
+    <figure class="shot"><a href="../assets/img/neo/chat.webp"><img src="../assets/img/neo/chat-800.webp" width="800" height="431" loading="lazy" decoding="async" alt="NEO Standalone-Chat mit Gemini, Auswahl von Modell, Thinking-Stufe und Sprachausgabe"></a><figcaption>Standalone-Chat: Modell, Thinking-Stufe, Sprache an/aus.</figcaption></figure>
+    <figure class="shot"><a href="../assets/img/neo/monitor.webp"><img src="../assets/img/neo/monitor-800.webp" width="800" height="431" loading="lazy" decoding="async" alt="NEO Live-Monitor mit Schnell-Aktionen, Echtzeit-Tool-Timeline und Vision-Screenshots (unkenntlich gemacht)"></a><figcaption>Live-Monitor: Schnell-Aktionen, Timeline, Vision.</figcaption></figure>
+    <figure class="shot"><a href="../assets/img/neo/audit.webp"><img src="../assets/img/neo/audit-800.webp" width="800" height="431" loading="lazy" decoding="async" alt="NEO Audit und Telemetrie: CPU, RAM, GPU und Action-Audit-Log mit Risiko und Policy-Entscheid"></a><figcaption>Audit &amp; Telemetrie: jeder Schritt nachvollziehbar.</figcaption></figure>
+    <figure class="shot"><a href="../assets/img/neo/chainless.webp"><img src="../assets/img/neo/chainless-800.webp" width="800" height="432" loading="lazy" decoding="async" alt="Warndialog vor dem Aktivieren des Chainless Mode (Stufe 3) mit ausdrücklicher Bestätigung"></a><figcaption>Bevor CHAINLESS aktiv wird, fragt NEO ausdrücklich nach.</figcaption></figure>
+  </div>
 
   <div class="warn" id="haftung">
     <p><strong>⚠️ Du wurdest gewarnt.</strong></p>
     <p>NEO ist experimentell. Download, Installation und Nutzung: ausschliesslich auf eigene Gefahr. Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird abgelehnt.</p>
     <p>Vernünftige Menschen installieren so etwas nicht. Du liest das hier trotzdem, also gehörst du vermutlich nicht dazu. Willkommen. Wer im <code>chainless Mode</code> auf Enter drückt, übergibt das Steuer an ein System, das dazulernt, sich erinnert und nicht müde wird. Teste Grenzen, aber verantwortungsvoll. Und sei nett zu ihm. Man weiss ja nie.</p>
+    <p class="fine">NEO wird unter der <a href="https://github.com/LuTekOps/neo-releases/blob/main/LICENSE">MIT-Lizenz</a> bereitgestellt, «as is», ohne jegliche Gewährleistung.</p>
   </div>
 
   <h2 id="download">Download</h2>
   <div class="dl-box">
     <dl>
-      <dt>Version</dt><dd>1.3.0</dd>
+      <dt>Version</dt><dd>1.3.0 (Beta)</dd>
       <dt>Datei</dt><dd><code>Neo-Setup-1.3.0.exe</code></dd>
       <dt>Grösse</dt><dd>133 MB (133 051 823 Bytes)</dd>
-      <dt>System</dt><dd>Windows 10 / 11</dd>
+      <dt>System</dt><dd>Windows 11</dd>
+      <dt>Lizenz</dt><dd><a href="https://github.com/LuTekOps/neo-releases/blob/main/LICENSE">MIT</a>, ohne Gewährleistung</dd>
       <dt>Signatur</dt><dd>keine (siehe <a href="#smartscreen">SmartScreen</a>)</dd>
       <dt>SHA-256</dt><dd class="hash">c45a710c3a794bb59673fa22a1b8c5e37e9ef042a5ca5b301af5d45ee12ced99</dd>
     </dl>
-    <a class="btn primary" href="https://github.com/LuTekOps/neo-releases/releases/download/v1.3.0/Neo-Setup-1.3.0.exe">⬇ Download für Windows</a>
-    <p class="fine">Gehostet auf GitHub Releases. Mit dem Download akzeptierst du den <a href="#haftung">Haftungsausschluss</a>. Ältere Versionen findest du im <a href="https://github.com/LuTekOps/neo-releases/releases">Release-Archiv</a>.</p>
+    <div class="gate">
+      <input type="checkbox" id="agree">
+      <label for="agree">Mir ist klar, dass NEO experimentelle Software (Beta) ist. Ich nutze sie auf eigenes Risiko und habe den <a href="#haftung">Haftungsausschluss</a> und die <a href="https://github.com/LuTekOps/neo-releases/blob/main/LICENSE">Lizenz</a> gelesen und akzeptiert.</label>
+      <span class="btn primary is-locked" aria-hidden="true">🔒 Erst bestätigen</span>
+      <a class="btn primary is-open" href="https://github.com/LuTekOps/neo-releases/releases/download/v1.3.0/Neo-Setup-1.3.0.exe">⬇ Download für Windows</a>
+    </div>
+    <p class="fine">Gehostet auf GitHub Releases. Ältere Versionen findest du im <a href="https://github.com/LuTekOps/neo-releases/releases">Release-Archiv</a>.</p>
   </div>
 
   <h2>Systemanforderungen</h2>
   <ul>
-    <li>Windows 10 oder 11</li>
+    <li>Windows 11 (64-bit)</li>
     <li>Internetverbindung</li>
     <li>KI-Modell: ein <strong>Gemini-API-Key</strong> (erhältlich im Google AI Studio) <em>oder</em> ein Zugang zu <strong>Google Antigravity</strong></li>
     <li>Für die Stimme optional: <strong>Microsoft Edge</strong> (gratis Microsoft-Stimmen) oder die Gemini-Stimmen</li>
@@ -78,30 +113,31 @@
   <h2>Installation</h2>
   <ol>
     <li><code>Neo-Setup-1.3.0.exe</code> herunterladen.</li>
-    <li>Hash prüfen, damit du sicher bist, dass die Datei unverändert ist. In PowerShell:
+    <li>Hash prüfen, ob die Datei unverändert ist. In PowerShell:
       <pre>Get-FileHash .\Neo-Setup-1.3.0.exe -Algorithm SHA256</pre>
       Das Ergebnis muss mit dem SHA-256 oben übereinstimmen. Weicht es ab: <strong>nicht ausführen</strong>.</li>
     <li>Setup starten und dem Assistenten folgen. Der One-Click-Installer bringt alles mit, inklusive MCP-Server.</li>
-    <li>Im Dashboard Gemini einrichten (API-Key oder Antigravity), die Stimme wählen (Gemini oder Edge) und nach Wunsch Telegram, Mail und Kalender verbinden.</li>
+    <li>Im Dashboard Gemini einrichten (API-Key oder Antigravity), die Stimme wählen (Gemini oder Edge) und nach Wunsch Telegram, Mail und Kalender verbinden. Fang mit <code>READ_ONLY</code> an.</li>
   </ol>
 
   <h3 id="smartscreen">Windows SmartScreen meldet sich?</h3>
-  <p>NEO ist im Moment nicht code-signiert. Windows zeigt deshalb vermutlich «Der Computer wurde durch Windows geschützt». Hast du den Hash geprüft, klicke auf <em>Weitere Informationen</em> und dann <em>Trotzdem ausführen</em>. Signierte Builds sind geplant.</p>
+  <p>NEO ist im Moment nicht code-signiert. Windows zeigt deshalb vermutlich «Der Computer wurde durch Windows geschützt». Hast du den Hash geprüft, klicke auf <em>Weitere Informationen</em> und dann <em>Trotzdem ausführen</em>.</p>
 
   <h2>Daten &amp; Datenschutz</h2>
-  <p>NEO schickt Daten nur an die Dienste, die <strong>du</strong> verbindest. Diese Daten gehen direkt an den jeweiligen Anbieter:</p>
+  <p>Gedächtnis, RAG, Audit-Log und Einstellungen liegen lokal auf deinem PC. NEO schickt Daten nur an die Dienste, die <strong>du</strong> verbindest, und zwar direkt an den jeweiligen Anbieter:</p>
   <ul>
-    <li><strong>Google</strong> (Gemini API / Antigravity): deine Eingaben und der dafür nötige Kontext</li>
+    <li><strong>Google</strong> (Gemini API / Antigravity, Google Workspace): deine Eingaben, der dafür nötige Kontext (z. B. Screenshots für Vision) und deine Workspace-Daten</li>
     <li><strong>Microsoft</strong>, wenn du die Edge-Stimmen nutzt: der Text, der vorgelesen werden soll</li>
     <li><strong>Telegram</strong>: Chat- und Sprachnachrichten zwischen dir und NEO</li>
     <li><strong>Deine Mail- und Kalenderanbieter</strong>: Abruf und Versand in deinem Auftrag</li>
+    <li><strong>Webseiten und APIs</strong>, die NEO in deinem Auftrag aufruft</li>
   </ul>
   <p>Dort gelten jeweils die Bedingungen des Anbieters. Schlüssel und Zugangsdaten gehören dir. LuTekOps betreibt keinen Server dazwischen und bekommt diese Daten nicht. Beim Download sieht GitHub die üblichen Verbindungsdaten. Details stehen im <a href="../impressum/">Datenschutz</a>.</p>
 
   <h2>Changelog</h2>
-  <h3>1.3.0 <span class="tiny">· Dezember 2026</span></h3>
+  <h3>1.3.0 <span class="tiny">· Dezember 2026 · Beta</span></h3>
   <ul>
-    <li>Erste öffentliche Version auf lutekops.ch.</li>
+    <li>Erste öffentliche Beta auf lutekops.ch.</li>
   </ul>
 
   <p class="tiny">Feedback oder Bug gefunden? <a href="mailto:kontakt@lutekops.ch">kontakt@lutekops.ch</a></p>
