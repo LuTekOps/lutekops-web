@@ -42,17 +42,17 @@
 
   <figure class="shot hero-shot">
     <a href="../assets/img/neo/tools.webp"><img src="../assets/img/neo/tools-800.webp" srcset="../assets/img/neo/tools-800.webp 800w, ../assets/img/neo/tools.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="862" alt="NEO Control Center: Werkzeugkasten mit 70 Windows- und MCP-Tools, Detailansicht von shell_exec mit Risiko-Stufe HIGH"></a>
-    <figcaption>Werkzeugkasten: 70 Tools, jedes mit Risiko-Stufe und JSON-Schema.</figcaption>
+    <figcaption>Werkzeugkasten: 71 Tools, jedes mit Risiko-Stufe und JSON-Schema.</figcaption>
   </figure>
 
   <h2>Was NEO kann</h2>
   <ul>
-    <li><strong>70 Tools:</strong> Shell und Prozesse, Dateisystem mit Rollback, Windows-UI-Automation, OCR und Vision, Browser (Playwright), Scheduler und Watcher.</li>
+    <li><strong>71 Tools:</strong> Shell und Prozesse, Dateisystem mit Rollback, Windows-UI-Automation, OCR und Vision, Browser (Playwright), Scheduler und Watcher.</li>
     <li><strong>Mail &amp; Kalender:</strong> Schnittstellen zu Google Workspace sowie weiteren Mail- und Kalenderdiensten.</li>
     <li><strong>Telegram:</strong> Mit NEO bequem per Telegram chatten, auch per Sprachnachricht (Whisper STT).</li>
     <li><strong>KI-Modell:</strong> Gemini per eigenem API-Key oder über Google Antigravity (Modus 1: MCP, Modus 2: Standalone-Chat).</li>
     <li><strong>Natürliche Sprache:</strong> Stimmen von Gemini oder kostenlos die Microsoft-Stimmen über Edge.</li>
-    <li><strong>Lernfähig:</strong> eigenes Gedächtnis mit lokalem RAG, Fakten und Triggern.</li>
+    <li><strong>Lernfähig:</strong> eigenes Gedächtnis mit lokalem RAG, Fakten und Triggern. Erinnert sich auch nach einem Neustart an frühere Gespräche, über Control Center und Telegram hinweg.</li>
     <li><strong>Windows-Dashboard:</strong> Die ganze Bedienung samt allen Einstellungen geht über die GUI, mit Live-Monitor, Audit-Log und Telemetrie.</li>
     <li><strong>One-Click-Installer:</strong> Bringt alles von Haus aus mit, inklusive MCP-Server.</li>
   </ul>
@@ -84,19 +84,19 @@
   <h2 id="download">Download</h2>
   <div class="dl-box">
     <dl>
-      <dt>Version</dt><dd>1.3.0 (Beta)</dd>
-      <dt>Datei</dt><dd><code>Neo-Setup-1.3.0.exe</code></dd>
-      <dt>Grösse</dt><dd>133 MB (133 051 823 Bytes)</dd>
+      <dt>Version</dt><dd>1.3.1 (Beta)</dd>
+      <dt>Datei</dt><dd><code>Neo-Setup-1.3.1.exe</code></dd>
+      <dt>Grösse</dt><dd>133 MB (133 077 234 Bytes)</dd>
       <dt>System</dt><dd>Windows 11</dd>
       <dt>Lizenz</dt><dd><a href="https://github.com/LuTekOps/neo-releases/blob/main/LICENSE">Freeware</a>, ohne Gewährleistung</dd>
       <dt>Signatur</dt><dd>keine (siehe <a href="#smartscreen">SmartScreen</a>)</dd>
-      <dt>SHA-256</dt><dd class="hash">c45a710c3a794bb59673fa22a1b8c5e37e9ef042a5ca5b301af5d45ee12ced99</dd>
+      <dt>SHA-256</dt><dd class="hash">6225793c87be0ad603c5f9b864b443970740bdfd86b4f6931b6f6bb34bd25e6b</dd>
     </dl>
     <div class="gate">
       <input type="checkbox" id="agree">
       <label for="agree">Mir ist klar, dass NEO experimentelle Software (Beta) ist. Ich nutze sie auf eigenes Risiko und habe den <a href="#haftung">Haftungsausschluss</a> und die <a href="https://github.com/LuTekOps/neo-releases/blob/main/LICENSE">Lizenz</a> gelesen und akzeptiert.</label>
       <span class="btn primary is-locked" aria-hidden="true">🔒 Erst bestätigen</span>
-      <a class="btn primary is-open" href="https://github.com/LuTekOps/neo-releases/releases/download/v1.3.0/Neo-Setup-1.3.0.exe">⬇ Download für Windows</a>
+      <a class="btn primary is-open" href="https://github.com/LuTekOps/neo-releases/releases/download/v1.3.1/Neo-Setup-1.3.1.exe">⬇ Download für Windows</a>
     </div>
     <p class="fine">Gehostet auf GitHub Releases. Ältere Versionen findest du im <a href="https://github.com/LuTekOps/neo-releases/releases">Release-Archiv</a>.</p>
   </div>
@@ -112,9 +112,9 @@
 
   <h2>Installation</h2>
   <ol>
-    <li><code>Neo-Setup-1.3.0.exe</code> herunterladen.</li>
+    <li><code>Neo-Setup-1.3.1.exe</code> herunterladen.</li>
     <li>Hash prüfen, ob die Datei unverändert ist. In PowerShell:
-      <pre>Get-FileHash .\Neo-Setup-1.3.0.exe -Algorithm SHA256</pre>
+      <pre>Get-FileHash .\Neo-Setup-1.3.1.exe -Algorithm SHA256</pre>
       Das Ergebnis muss mit dem SHA-256 oben übereinstimmen. Weicht es ab: <strong>nicht ausführen</strong>.</li>
     <li>Setup starten und dem Assistenten folgen. Der One-Click-Installer bringt alles mit, inklusive MCP-Server.</li>
     <li>Im Dashboard Gemini einrichten (API-Key oder Antigravity), die Stimme wählen (Gemini oder Edge) und nach Wunsch Telegram, Mail und Kalender verbinden. Fang mit <code>READ_ONLY</code> an.</li>
@@ -135,6 +135,14 @@
   <p>Dort gelten jeweils die Bedingungen des Anbieters. Schlüssel und Zugangsdaten gehören dir. LuTekOps betreibt keinen Server dazwischen und bekommt diese Daten nicht. Beim Download sieht GitHub die üblichen Verbindungsdaten. Details stehen im <a href="../impressum/">Datenschutz</a>.</p>
 
   <h2>Changelog</h2>
+  <h3>1.3.1 <span class="tiny">· 7. Dezember 2026 · Beta</span></h3>
+  <ul>
+    <li><strong>Neu:</strong> Gedächtnis, das einen Neustart übersteht. NEO erinnert sich über Control Center und Telegram hinweg. Neues Tool <code>conversation_history_search</code> (jetzt 71 Tools).</li>
+    <li><strong>Neu:</strong> Aufbewahrung des Gesprächs-Caches einstellbar (manuell, 6, 12 oder 24 Monate), Löschen mit Bestätigung in zwei Schritten.</li>
+    <li><strong>Behoben:</strong> Kein Kontextverlust mehr nach Neustart. Keine doppelten Antworten mehr als Text und Audio, Race-Condition bei Telegram behoben.</li>
+    <li><strong>Geändert:</strong> Strikte Trennung: Tippen bringt nur Text, Sprechen nur Audio, im Control Center wie in Telegram.</li>
+    <li><strong>Sicherheit:</strong> Secrets werden vor dem Speichern geschwärzt. Schutz gegen Prompt-Injection zweiter Ordnung und Memory-Poisoning. Datenbank mit NTFS-ACLs nur für den eigenen Benutzer. Grössenlimits und FTS5-Hardening.</li>
+  </ul>
   <h3>1.3.0 <span class="tiny">· Dezember 2026 · Beta</span></h3>
   <ul>
     <li>Erste öffentliche Beta auf lutekops.ch.</li>
