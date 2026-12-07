@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#07040d">
+  <title>NEO · Windows-Agent · LuTekOps</title>
+  <meta name="description" content="NEO – experimenteller KI-Agent für Windows von LuTekOps. Läuft lokal, denkt mit Google Gemini (eigener API-Key) oder Antigravity. Download, Systemanforderungen, SHA-256, Changelog.">
+  <link rel="canonical" href="https://lutekops.ch/neo/">
+  <meta property="og:url" content="https://lutekops.ch/neo/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LuTekOps">
+  <meta property="og:title" content="NEO · Windows-Agent von LuTekOps">
+  <meta property="og:description" content="Experimenteller KI-Agent für Windows. Bring your own Gemini-Key oder Antigravity.">
+  <meta property="og:image" content="https://lutekops.ch/assets/img/og-neo.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="top">
+  <a class="mini-brand" href="../"><img src="../assets/img/logo-round.webp" alt="" width="36" height="36"> <span>LuTekOps</span></a>
+  <nav><a href="../#neo">← zurück</a></nav>
+</header>
+<main class="legal">
+  <p class="kicker">// projekt_03 · neo</p>
+  <h1 class="neo-title">NEO <span class="neo-tag">windows-agent</span></h1>
+  <p class="lead neo">Local Personal PC Agent.</p>
+  <p>NEO ist ein experimenteller KI-Agent für Windows. Die App läuft lokal auf deinem PC. Für das Denken nutzt sie Google Gemini, entweder mit <strong>deinem eigenen Gemini-API-Key</strong> oder über <strong>Google Antigravity</strong>.</p>
+
+  <div class="warn" id="haftung">
+    <p><strong>⚠️ Experimentell: Nutzung auf eigene Gefahr</strong></p>
+    <p>NEO ist ein experimentelles Produkt. Download, Installation und Nutzung erfolgen ausschliesslich auf eigene Gefahr. Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird abgelehnt, soweit das Gesetz es zulässt. Ein KI-Agent kann Fehler machen: Prüfe, was er tun will, bevor du es zulässt, und lege Backups an.</p>
+  </div>
+
+  <h2 id="download">Download</h2>
+  <div class="dl-box">
+    <dl>
+      <dt>Version</dt><dd>1.3.0</dd>
+      <dt>Datei</dt><dd><code>Neo-Setup-1.3.0.exe</code></dd>
+      <dt>Grösse</dt><dd>133 MB (133 051 823 Bytes)</dd>
+      <dt>System</dt><dd>Windows 10 / 11</dd>
+      <dt>Signatur</dt><dd>keine (siehe <a href="#smartscreen">SmartScreen</a>)</dd>
+      <dt>SHA-256</dt><dd class="hash">c45a710c3a794bb59673fa22a1b8c5e37e9ef042a5ca5b301af5d45ee12ced99</dd>
+    </dl>
+    <a class="btn primary" href="https://github.com/LuTekOps/neo-releases/releases/download/v1.3.0/Neo-Setup-1.3.0.exe">⬇ Download für Windows</a>
+    <p class="fine">Gehostet auf GitHub Releases. Mit dem Download akzeptierst du den <a href="#haftung">Haftungsausschluss</a>. Ältere Versionen findest du im <a href="https://github.com/LuTekOps/neo-releases/releases">Release-Archiv</a>.</p>
+  </div>
+
+  <h2>Systemanforderungen</h2>
+  <ul>
+    <li>Windows 10 oder 11</li>
+    <li>Internetverbindung</li>
+    <li>Ein <strong>Gemini-API-Key</strong> (erhältlich im Google AI Studio) <em>oder</em> ein Zugang zu <strong>Google Antigravity</strong></li>
+  </ul>
+
+  <h2>Installation</h2>
+  <ol>
+    <li><code>Neo-Setup-1.3.0.exe</code> herunterladen.</li>
+    <li>Hash prüfen, damit du sicher bist, dass die Datei unverändert ist. In PowerShell:
+      <pre>Get-FileHash .\Neo-Setup-1.3.0.exe -Algorithm SHA256</pre>
+      Das Ergebnis muss mit dem SHA-256 oben übereinstimmen. Weicht es ab: <strong>nicht ausführen</strong>.</li>
+    <li>Setup starten und dem Assistenten folgen.</li>
+    <li>NEO öffnen und deinen Gemini-API-Key eintragen oder dich über Antigravity anmelden.</li>
+  </ol>
+
+  <h3 id="smartscreen">Windows SmartScreen meldet sich?</h3>
+  <p>NEO ist im Moment nicht code-signiert. Windows zeigt deshalb vermutlich «Der Computer wurde durch Windows geschützt». Hast du den Hash geprüft, klicke auf <em>Weitere Informationen</em> und dann <em>Trotzdem ausführen</em>. Signierte Builds sind geplant.</p>
+
+  <h2>Daten &amp; Datenschutz</h2>
+  <p>Deine Eingaben und der Kontext, den NEO dafür braucht, gehen <strong>direkt an Google</strong> (Gemini API bzw. Antigravity) und werden dort nach den Bedingungen von Google verarbeitet. Der API-Key gehört dir und bleibt auf deinem Rechner. LuTekOps betreibt keinen Server dazwischen und bekommt diese Daten nicht. Beim Download sieht GitHub die üblichen Verbindungsdaten. Details stehen im <a href="../impressum/">Datenschutz</a>.</p>
+
+  <h2>Changelog</h2>
+  <h3>1.3.0 <span class="tiny">· Dezember 2026</span></h3>
+  <ul>
+    <li>Erste öffentliche Version auf lutekops.ch.</li>
+  </ul>
+
+  <p class="tiny">Feedback oder Bug gefunden? <a href="mailto:kontakt@lutekops.ch">kontakt@lutekops.ch</a></p>
+</main>
+<footer>
+  <p>© 2026 LuTekOps · Made in Switzerland · <a href="../impressum/">Impressum &amp; Datenschutz</a></p>
+</footer>
+</body>
+</html>
