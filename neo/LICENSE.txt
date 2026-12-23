@@ -1,0 +1,90 @@
+NEO – Freeware-Lizenz (Endnutzer-Lizenzvertrag)
+Version 1.0 · Dezember 2026
+
+Lizenzgeber: Luca Parise, handelnd unter der Bezeichnung LuTekOps, Schweiz
+             (kontakt@lutekops.ch)
+Software:    NEO – Local Personal PC Agent, inkl. Installer, Begleitdateien
+             und Updates («Software»)
+
+Mit dem Herunterladen, Installieren oder Verwenden der Software akzeptierst
+du diese Lizenz. Wenn du nicht einverstanden bist, lade die Software nicht
+herunter, installiere sie nicht und verwende sie nicht.
+
+1. Nutzungsrecht
+   Du erhältst unentgeltlich ein einfaches, nicht übertragbares und jederzeit
+   widerrufbares Recht, die Software für private und eigene interne Zwecke
+   zu installieren und zu nutzen.
+
+2. Einschränkungen
+   Ohne vorherige schriftliche Zustimmung des Lizenzgebers ist es nicht
+   erlaubt,
+   a) die Software zu verkaufen, zu vermieten, zu verleihen oder sonst gegen
+      Entgelt anzubieten;
+   b) die Software weiterzuverbreiten, öffentlich zugänglich zu machen oder
+      auf anderen Download-Seiten bereitzustellen (verlinke stattdessen auf
+      https://lutekops.ch/neo/);
+   c) die Software zu verändern, zu dekompilieren oder zurückzuentwickeln,
+      soweit das Gesetz dies nicht ausdrücklich erlaubt;
+   d) Urheberrechts- oder Markenhinweise zu entfernen.
+   Alle Rechte, die nicht ausdrücklich eingeräumt werden, bleiben beim
+   Lizenzgeber.
+
+3. Experimentelle Software
+   Die Software ist eine experimentelle Beta-Version (Work in Progress).
+   Sie kann Fehler enthalten und sich unvorhersehbar verhalten. Als
+   KI-Agent kann sie selbständig Befehle ausführen, Dateien ändern oder
+   löschen, Nachrichten versenden und Termine anlegen, insbesondere in den
+   Modi FULL_AUTO und CHAINLESS. Du allein entscheidest, welche Rechte und
+   Zugänge du der Software gibst, und trägst dafür die volle Verantwortung.
+   Lege vor der Nutzung Datensicherungen an.
+
+4. Keine Gewährleistung
+   Die Software wird «wie besehen» («AS IS») und ohne jegliche
+   Gewährleistung bereitgestellt, weder ausdrücklich noch stillschweigend,
+   insbesondere ohne Gewähr für Fehlerfreiheit, Sicherheit, Verfügbarkeit,
+   Eignung für einen bestimmten Zweck oder die Nichtverletzung von Rechten
+   Dritter. Es besteht kein Anspruch auf Support, Updates oder
+   Fehlerbehebung.
+
+5. Haftungsausschluss
+   Jede Haftung des Lizenzgebers für Schäden aller Art im Zusammenhang mit
+   dem Herunterladen, der Installation oder der Nutzung der Software wird
+   ausgeschlossen. Das gilt insbesondere für Schäden an Hard- und Software,
+   Datenverlust, entgangenen Gewinn, Folgeschäden, Schäden durch
+   Handlungen oder Fehlentscheidungen der KI, durch Prompt-Injections sowie
+   durch Dienste Dritter.
+
+6. Dienste Dritter
+   Die Software nutzt Dienste Dritter, die du selbst verbindest (z. B.
+   Google Gemini / Antigravity, Google Workspace, Microsoft Edge, Telegram,
+   Mail- und Kalenderanbieter). Für diese gelten ausschliesslich deren
+   Bedingungen. Der Lizenzgeber hat darauf keinen Einfluss und haftet dafür
+   nicht. Kosten bei diesen Diensten trägst du selbst.
+
+7. Freistellung
+   Du stellst den Lizenzgeber von Ansprüchen Dritter frei, die aus deiner
+   Nutzung der Software oder einem Verstoss gegen diese Lizenz entstehen.
+
+8. Beendigung
+   Die Lizenz endet automatisch, wenn du gegen sie verstösst. Du kannst sie
+   jederzeit beenden, indem du die Software deinstallierst.
+
+9. Schlussbestimmungen
+   Es gilt ausschliesslich Schweizer Recht unter Ausschluss des
+   Kollisionsrechts und des UN-Kaufrechts (CISG). Gerichtsstand ist der
+   Wohnsitz des Lizenzgebers, soweit kein zwingender Gerichtsstand
+   entgegensteht. Sollte eine Bestimmung dieser Lizenz ganz oder teilweise
+   unwirksam sein, bleiben die übrigen Bestimmungen wirksam; an die Stelle
+   der unwirksamen Bestimmung tritt die rechtlich zulässige Regelung, die
+   ihrem Zweck am nächsten kommt.
+
+---------------------------------------------------------------------------
+English summary (the German text above is binding):
+NEO is free, closed-source, experimental beta software, licensed for
+personal and internal use only. No selling, redistribution, modification
+or reverse engineering. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY
+OF ANY KIND. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DAMAGES,
+INCLUDING DATA LOSS, ARISING FROM THE USE OF THE SOFTWARE. Swiss law
+applies.
+
+Copyright (c) 2026 Luca Parise, LuTekOps. Alle Rechte vorbehalten.
