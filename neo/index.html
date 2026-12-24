@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://lutekops.ch/neo/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LuTekOps">
-  <meta property="og:title" content="NEO · Windows-Agent von LuTekOps">
-  <meta property="og:description" content="Experimenteller KI-Agent für Windows. Bring your own Gemini-Key oder Antigravity.">
+  <meta property="og:title" content="NEO · Windows-Agent · LuTekOps">
+  <meta property="og:description" content="NEO – experimenteller KI-Agent (Beta) für Windows 11 von LuTekOps. Mail &amp; Kalender, Full_Auto-PC-Steuerung, Telegram mit Sprache, Gemini per API-Key oder Antigravity, natürliche Stimmen von Gemini oder gratis von Microsoft über Edge, eigenes RAG. Download, Systemanforderungen, SHA-256, Changelog.">
   <meta property="og:image" content="https://lutekops.ch/assets/img/og-neo.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,56 +24,73 @@
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
+
 <header class="top">
-  <a class="mini-brand" href="../"><img src="../assets/img/logo-round.webp" alt="" width="36" height="36"> <span>LuTekOps</span></a>
-  <nav><a href="../#neo">← zurück</a></nav>
+  <a class="mini-brand" href="../" aria-label="LuTekOps – Startseite"><img src="../assets/img/logo-round.webp" alt="" width="36" height="36"> <span>LuTekOps</span></a>
+  <nav aria-label="Hauptnavigation">
+    <a href="../">lutekops</a>
+    <a class="pk" href="../picker/">picker</a>
+    <a class="kb" href="../kaboom/">kaboom</a>
+    <a class="ne" href="../neo/" aria-current="page">neo</a>
+    <a class="zo" href="../zoe/">zoe</a>
+    <a href="../#kontakt">kontakt</a>
+  </nav>
 </header>
-<main class="legal neo-page">
-  <p class="kicker">// projekt_03 · neo · beta</p>
-  <div class="app-head">
-    <img src="../assets/img/neo/neo-icon.webp" alt="" width="64" height="64">
+
+<main class="ne">
+  <section class="ph">
     <div>
-      <h1 class="neo-title">NEO <span class="neo-tag">windows-agent · beta</span></h1>
-      <p class="by">Local Control Center · by <span class="glow">LuTekOps</span></p>
+      <div class="idr"><img src="../assets/img/neo/mark.webp" alt="" width="72" height="72"><p>KI-Agent · Windows 11<br>by LuTekOps</p></div>
+      <h1>NEO</h1>
+      <p class="claim">Dein KI-Agent direkt auf dem Desktop.</p>
+      <p>NEO ist ein <strong>experimenteller</strong> KI-Agent für Windows 11, im Moment noch eine Beta und Work in Progress. Er arbeitet mit deinen Mails und deinem Kalender, bedient auf Wunsch den ganzen PC selbst und ist per Telegram erreichbar, auch per Sprache. Als KI-Modell nutzt er <strong>Google Gemini</strong>, mit deinem eigenen API-Key oder über Google Antigravity. Für die natürliche Sprache stehen die <strong>Gemini-Stimmen</strong> bereit oder <strong>gratis die Microsoft-Stimmen über Edge</strong>.</p>
+      <p class="status"><span class="dot"></span> Beta · v1.3.1 · experimentell</p>
+      <div class="cta left"><a class="btn primary" href="#download">⬇ Zum Download</a></div>
     </div>
-  </div>
-  <p class="lead neo">Local Personal PC Agent.</p>
-  <p>NEO ist ein <strong>experimenteller</strong> KI-Agent für Windows 11, im Moment noch eine Beta und Work in Progress. Er arbeitet mit deinen Mails und deinem Kalender, bedient auf Wunsch den ganzen PC selbst und ist per Telegram erreichbar, auch per Sprache. Als KI-Modell nutzt er <strong>Google Gemini</strong>, mit deinem eigenen API-Key oder über Google Antigravity. Für die natürliche Sprache stehen die <strong>Gemini-Stimmen</strong> bereit oder <strong>gratis die Microsoft-Stimmen über Edge</strong>.</p>
-
-  <figure class="shot hero-shot">
-    <a href="../assets/img/neo/tools.webp"><img src="../assets/img/neo/tools-800.webp" srcset="../assets/img/neo/tools-800.webp 800w, ../assets/img/neo/tools.webp 1600w" sizes="(max-width: 800px) 100vw, 760px" width="1600" height="862" alt="NEO Control Center: Werkzeugkasten mit 70 Windows- und MCP-Tools, Detailansicht von shell_exec mit Risiko-Stufe HIGH"></a>
-    <figcaption>Werkzeugkasten: 71 Tools, jedes mit Risiko-Stufe und JSON-Schema.</figcaption>
-  </figure>
-
-  <h2>Was NEO kann</h2>
-  <ul>
-    <li><strong>71 Tools:</strong> Shell und Prozesse, Dateisystem mit Rollback, Windows-UI-Automation, OCR und Vision, Browser (Playwright), Scheduler und Watcher.</li>
-    <li><strong>Mail &amp; Kalender:</strong> Schnittstellen zu Google Workspace sowie weiteren Mail- und Kalenderdiensten.</li>
-    <li><strong>Telegram:</strong> Mit NEO bequem per Telegram chatten, auch per Sprachnachricht (Whisper STT).</li>
-    <li><strong>KI-Modell:</strong> Gemini per eigenem API-Key oder über Google Antigravity (Modus 1: MCP, Modus 2: Standalone-Chat).</li>
-    <li><strong>Natürliche Sprache:</strong> Stimmen von Gemini oder kostenlos die Microsoft-Stimmen über Edge.</li>
-    <li><strong>Lernfähig:</strong> eigenes Gedächtnis mit lokalem RAG, Fakten und Triggern. Erinnert sich auch nach einem Neustart an frühere Gespräche, über Control Center und Telegram hinweg.</li>
-    <li><strong>Windows-Dashboard:</strong> Die ganze Bedienung samt allen Einstellungen geht über die GUI, mit Live-Monitor, Audit-Log und Telemetrie.</li>
-    <li><strong>One-Click-Installer:</strong> Bringt alles von Haus aus mit, inklusive MCP-Server.</li>
-  </ul>
-
-  <h2>Vier Stufen Autonomie</h2>
-  <p>Du entscheidest, wie viel NEO selbst darf. Jeder Tool-Call läuft durch eine Policy-Engine. Bei riskanten Aktionen fragt NEO nach, ausser im <code>CHAINLESS</code>-Modus.</p>
-  <ol class="levels" start="0">
-    <li><code>READ_ONLY</code>: nur lesen, nichts verändern.</li>
-    <li><code>SAFE_WRITE</code>: Schreiben innerhalb deiner Safe-Zone.</li>
-    <li><code>FULL_AUTO</code>: bedient den PC selbst, fragt bei HIGH-Risiko nach.</li>
-    <li><code>CHAINLESS</code>: führt <strong>alles</strong> ohne Rückfrage aus. Nur mit ausdrücklicher Bestätigung.</li>
-  </ol>
-  <p>Der <strong>Not-Aus</strong> <code>Ctrl+Alt+Shift+Backspace</code> stoppt NEO jederzeit. Das Audit-Log protokolliert jede Aktion, Secrets werden darin geschwärzt. Das sind Hilfen, <strong>keine Garantie</strong>: Fehlentscheidungen der KI oder Prompt-Injections können trotzdem Schaden anrichten.</p>
-
-  <div class="gallery">
+    <figure class="shot">
+      <a href="../assets/img/neo/tools.webp"><img src="../assets/img/neo/tools-800.webp" srcset="../assets/img/neo/tools-800.webp 800w, ../assets/img/neo/tools.webp 1600w" sizes="(max-width: 860px) 100vw, 540px" width="1600" height="862" alt="NEO Control Center: Werkzeugkasten mit Windows- und MCP-Tools, Detailansicht von shell_exec mit Risiko-Stufe HIGH"></a>
+      <figcaption>Werkzeugkasten: 71 Tools, jedes mit Risiko-Stufe und JSON-Schema.</figcaption>
+    </figure>
+  </section>
+  <section>
+    <dl class="facts">
+      <div><dt>plattform</dt><dd>Windows 11</dd></div>
+      <div><dt>tools</dt><dd>71</dd></div>
+      <div><dt>ki-modell</dt><dd>Gemini</dd></div>
+      <div><dt>preis</dt><dd>gratis</dd></div>
+    </dl>
+  </section>
+  <section class="block">
+    <h2>Was NEO kann</h2>
+    <ul class="fl">
+      <li><b>71 Tools</b><span>Shell und Prozesse, Dateisystem mit Rollback, Windows-UI-Automation, OCR und Vision, Browser (Playwright), Scheduler und Watcher.</span></li>
+      <li><b>Mail &amp; Kalender</b><span>Schnittstellen zu Google Workspace sowie weiteren Mail- und Kalenderdiensten.</span></li>
+      <li><b>Telegram</b><span>Mit NEO bequem per Telegram chatten, auch per Sprachnachricht (Whisper STT).</span></li>
+      <li><b>KI-Modell</b><span>Gemini per eigenem API-Key oder über Google Antigravity (Modus 1: MCP, Modus 2: Standalone-Chat).</span></li>
+      <li><b>Natürliche Sprache</b><span>Stimmen von Gemini oder kostenlos die Microsoft-Stimmen über Edge.</span></li>
+      <li><b>Lernfähig</b><span>Eigenes Gedächtnis mit lokalem RAG, Fakten und Triggern. Erinnert sich auch nach einem Neustart an frühere Gespräche, über Control Center und Telegram hinweg.</span></li>
+      <li><b>Windows-Dashboard</b><span>Die ganze Bedienung samt allen Einstellungen geht über die GUI, mit Live-Monitor, Audit-Log und Telemetrie.</span></li>
+      <li><b>One-Click-Installer</b><span>Bringt alles von Haus aus mit, inklusive MCP-Server.</span></li>
+    </ul>
+  </section>
+  <section class="block">
+    <h2>Vier Stufen Autonomie</h2>
+    <p class="sub">Du entscheidest, wie viel NEO selbst darf. Jeder Tool-Call läuft durch eine Policy-Engine. Bei riskanten Aktionen fragt NEO nach, ausser im <code>CHAINLESS</code>-Modus.</p>
+    <ol class="modes" start="0">
+      <li class="m0"><code>READ_ONLY</code><p>Nur lesen, nichts verändern.</p></li>
+      <li class="m1"><code>SAFE_WRITE</code><p>Schreiben innerhalb deiner Safe-Zone.</p></li>
+      <li class="m2"><code>FULL_AUTO</code><p>Bedient den PC selbst, fragt bei HIGH-Risiko nach.</p></li>
+      <li class="m3"><code>CHAINLESS</code><p>Führt <strong>alles</strong> ohne Rückfrage aus. Nur mit ausdrücklicher Bestätigung.</p></li>
+    </ol>
+    <p class="after">Der <strong>Not-Aus</strong> <code>Ctrl+Alt+Shift+Backspace</code> stoppt NEO jederzeit. Das Audit-Log protokolliert jede Aktion, Secrets werden darin geschwärzt. Das sind Hilfen, <strong>keine Garantie</strong>: Fehlentscheidungen der KI oder Prompt-Injections können trotzdem Schaden anrichten.</p>
+    <div class="gallery">
     <figure class="shot"><a href="../assets/img/neo/chat.webp"><img src="../assets/img/neo/chat-800.webp" width="800" height="431" loading="lazy" decoding="async" alt="NEO Standalone-Chat mit Gemini, Auswahl von Modell, Thinking-Stufe und Sprachausgabe"></a><figcaption>Standalone-Chat: Modell, Thinking-Stufe, Sprache an/aus.</figcaption></figure>
     <figure class="shot"><a href="../assets/img/neo/monitor.webp"><img src="../assets/img/neo/monitor-800.webp" width="800" height="431" loading="lazy" decoding="async" alt="NEO Live-Monitor mit Schnell-Aktionen, Echtzeit-Tool-Timeline und Vision-Screenshots (unkenntlich gemacht)"></a><figcaption>Live-Monitor: Schnell-Aktionen, Timeline, Vision.</figcaption></figure>
     <figure class="shot"><a href="../assets/img/neo/audit.webp"><img src="../assets/img/neo/audit-800.webp" width="800" height="431" loading="lazy" decoding="async" alt="NEO Audit und Telemetrie: CPU, RAM, GPU und Action-Audit-Log mit Risiko und Policy-Entscheid"></a><figcaption>Audit &amp; Telemetrie: jeder Schritt nachvollziehbar.</figcaption></figure>
     <figure class="shot"><a href="../assets/img/neo/chainless.webp"><img src="../assets/img/neo/chainless-800.webp" width="800" height="432" loading="lazy" decoding="async" alt="Warndialog vor dem Aktivieren des Chainless Mode (Stufe 3) mit ausdrücklicher Bestätigung"></a><figcaption>Bevor CHAINLESS aktiv wird, fragt NEO ausdrücklich nach.</figcaption></figure>
   </div>
-
+  </section>
+  <section class="legal wide">
   <div class="warn" id="haftung">
     <p><strong>⚠️ Du wurdest gewarnt.</strong></p>
     <p>NEO ist experimentell. Download, Installation und Nutzung: ausschliesslich auf eigene Gefahr. Jede Haftung für Schäden an Hard- und Software, Datenverlust oder Folgeschäden wird abgelehnt.</p>
@@ -149,9 +166,21 @@
   </ul>
 
   <p class="tiny">Feedback oder Bug gefunden? <a href="mailto:kontakt@lutekops.ch">kontakt@lutekops.ch</a></p>
+  </section>
+  <section class="block">
+    <h2>Weitere Projekte</h2>
+    <div class="more">
+      <a class="pk" href="../picker/"><img src="../assets/img/picker-icon.svg" alt="" width="44" height="44" loading="lazy"><span><b>Picker</b><small>Android-App</small></span></a>
+      <a class="kb" href="../kaboom/"><img src="../assets/img/kaboom/icon.webp" alt="" width="44" height="44" loading="lazy"><span><b>Kaboom &amp; Sons</b><small>2D-Physik-Game · Android</small></span></a>
+      <a class="zo" href="../zoe/"><img src="../assets/img/zoe/icon.webp" alt="" width="44" height="44" loading="lazy"><span><b>Zoe</b><small>KI-Agent · Android</small></span></a>
+    </div>
+  </section>
 </main>
+
 <footer>
+  <img src="../assets/img/logo-round.webp" alt="" width="56" height="56" loading="lazy">
   <p>© 2026 LuTekOps · Made in Switzerland · <a href="../impressum/">Impressum &amp; Datenschutz</a></p>
+  <p class="tiny">Keine Cookies. Keine Tracker. Nur HTML, CSS und ein bisschen JavaScript.</p>
 </footer>
 </body>
 </html>
