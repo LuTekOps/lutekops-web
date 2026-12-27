@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#07040d">
+  <meta name="google-site-verification" content="8KWiDlJk8dZb4YWInqEGi_LfHeSnFPzerXqF7C43k3g">
+  <title>LuTekOps · Code. Build. Operate.</title>
+  <meta name="description" content="LuTekOps is an independent tech lab from Switzerland, building apps, games and AI agents, all from a single source.">
+  <link rel="canonical" href="https://lutekops.ch/en/">
+  <link rel="alternate" hreflang="de" href="https://lutekops.ch/">
+  <link rel="alternate" hreflang="en" href="https://lutekops.ch/en/">
+  <link rel="alternate" hreflang="x-default" href="https://lutekops.ch/">
+  <meta property="og:url" content="https://lutekops.ch/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LuTekOps">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="LuTekOps · Code. Build. Operate.">
+  <meta property="og:description" content="LuTekOps is an independent tech lab from Switzerland, building apps, games and AI agents, all from a single source.">
+  <meta property="og:image" content="https://lutekops.ch/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="../apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="mini-brand" href="./" aria-label="LuTekOps – Home"><img src="../assets/img/logo-round.webp" alt="" width="36" height="36"> <span>LuTekOps</span></a>
+  <nav aria-label="Main navigation">
+    <a href="./" aria-current="page">lutekops</a>
+    <a class="pk" href="picker/">picker</a>
+    <a class="kb" href="kaboom/">kaboom</a>
+    <a class="ne" href="neo/">neo</a>
+    <a class="zo" href="zoe/">zoe</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><a href="../" lang="de" hreflang="de" aria-label="Deutsch">DE</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></div>
+</header>
+
+<main id="top">
+  <section class="launch">
+    <div>
+      <h1>Apps, games and <span class="glow">AI agents</span> from Switzerland.</h1>
+      <div class="cta left">
+        <a class="btn ghost" href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="term" id="projects">
+      <div class="term-bar"><span>~/projects — zsh</span><b class="wc"><button type="button" data-msg="just click click, nothing else" aria-label="Minimize">—</button><button type="button" data-msg="just click click, nothing else" aria-label="Maximize">☐</button><button type="button" data-msg="just click click, nothing else" aria-label="Close">✕</button></b></div>
+      <p class="cmd"><span class="p">$</span> ls ~/projects</p>
+      <div class="rows">
+        <a class="pk" id="picker" href="picker/"><img src="../assets/img/picker-icon.svg" alt="" width="56" height="56"><span><b>Picker</b><small>Android app</small></span><span class="st live">Now on Google Play</span></a>
+        <a class="kb" id="kaboom" href="kaboom/"><img src="../assets/img/kaboom/icon.webp" alt="" width="56" height="56"><span><b>Kaboom &amp; Sons</b><small>2D physics game · Android</small></span><span class="st">coming soon</span></a>
+        <a class="ne" id="neo" href="neo/"><img src="../assets/img/neo/mark.webp" alt="" width="56" height="56"><span><b>NEO</b><small>AI agent · Windows 11</small></span><span class="st">Beta · v1.3.1</span></a>
+        <a class="zo" id="zoe" href="zoe/"><img src="../assets/img/zoe/icon.webp" alt="" width="56" height="56"><span><b>Zoe</b><small>AI agent · Android</small></span><span class="st">Beta · v1.0.0</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="block reveal">
+    <h2>From idea to operations.<br><span class="glow">All from a single source.</span></h2>
+    <div class="about-grid">
+      <div class="prose">
+        <p>LuTekOps is a small, independent tech lab from Switzerland. It builds things people actually use, with no agency, no overhead and no buzzword bingo.</p>
+        <p>The name says it all: <strong>Lu</strong> for the human behind it, <strong>Tek</strong> for the technology, <strong>Ops</strong> for everything that comes after.</p>
+        <p>How it works: small steps, clean reviews, automated builds and privacy considered from day one. And enough coffee. OK, let’s be honest: vast amounts of coffee.</p>
+      </div>
+      <div class="card code-card">
+        <div class="term-bar"><span>profile.yml</span><b class="wc"><button type="button" data-msg="Oh, come on! 😂" aria-label="Minimize">—</button><button type="button" data-msg="Oh, come on! 😂" aria-label="Maximize">☐</button><button type="button" data-msg="Oh, come on! 😂" aria-label="Close">✕</button></b></div>
+<pre><span class="k">name:</span>     <span class="s">LuTekOps</span>
+<span class="k">based:</span>    <span class="s">Switzerland</span>
+<span class="k">role:</span>     <span class="s">dev + ops + security</span>
+<span class="k">builds:</span>   <span class="s">[apps, games, ai-agents]</span>
+<span class="k">pipeline:</span> <span class="s">[idea, code, review, ship, run]</span>
+<span class="k">trackers:</span> <span class="n">0</span>   <span class="c"># on this site</span>
+<span class="k">coffee:</span>   <span class="n">.inf</span></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="security" class="block reveal">
+    <h2>Security is built in.</h2>
+    <p class="sub">Not bolted on afterwards, but there from the first line of code.</p>
+    <ul class="sec-grid three">
+      <li><code>[✓] least_privilege</code><b>Least privilege</b><span>Every access gets exactly the permissions it needs, and not one more.</span></li>
+      <li><code>[✓] rls</code><b>Isolated data</b><span>Row-level security in the database: everyone sees only what is meant for them, even if someone pokes at the API directly.</span></li>
+      <li><code>[✓] secrets</code><b>Secrets stay secret</b><span>Secret keys never live in the code and never in the repository.</span></li>
+      <li><code>[✓] auth</code><b>Strong sign-in</b><span>Passwords are checked against known data breaches, and bots stay out.</span></li>
+      <li><code>[✓] web</code><b>Hardened websites</b><span>HTTPS only, a strict Content Security Policy, no scripts from third-party servers.</span></li>
+      <li><code>[✓] retention</code><b>Data with an expiry date</b><span>Logs and old data disappear after fixed periods instead of lying around forever.</span></li>
+    </ul>
+    <p class="sec-foot">And before every release: code review and permissions check. Found a vulnerability? <a href="mailto:kontakt@lutekops.ch">kontakt@lutekops.ch</a></p>
+  </section>
+
+  <section id="stack" class="block reveal">
+    <h2>Tech stack</h2>
+    <dl class="tech">
+      <div><dt>languages</dt><dd><span>Kotlin</span><span>Java</span><span>C#</span><span>Python</span><span>Rust</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span></dd></div>
+      <div><dt>platforms</dt><dd><span>Android</span><span>Windows</span><span>Web</span></dd></div>
+      <div><dt>frameworks</dt><dd><span>Jetpack Compose</span><span>Unity</span><span>React</span></dd></div>
+      <div><dt>ai</dt><dd><span>Gemini</span><span>MCP</span><span>RAG</span><span>On-device models</span></dd></div>
+      <div><dt>backend</dt><dd><span>Supabase</span><span>PostgreSQL</span><span>Edge Functions</span></dd></div>
+      <div><dt>ops</dt><dd><span>Git</span><span>GitHub Pages</span><span>Code reviews</span><span>automated tests</span></dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="block reveal contact">
+    <h2>Idea? Feedback? Found a bug?</h2>
+    <p>Drop us an email. The reply comes from a human, not a ticketing system.</p>
+    <a class="mail" href="mailto:kontakt@lutekops.ch"><span class="p">&gt;</span> kontakt@lutekops.ch</a>
+  </section>
+</main>
+
+<footer>
+  <img src="../assets/img/logo-round.webp" alt="" width="56" height="56" loading="lazy">
+  <p>© 2026 LuTekOps · Made in Switzerland · <a href="impressum/">Imprint &amp; Privacy</a></p>
+  <p class="tiny">No cookies. No trackers. Just HTML, CSS and a little JavaScript. <span class="egg">↑↑↓↓←→←→BA</span></p>
+</footer>
+</body>
+</html>

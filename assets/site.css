@@ -402,3 +402,11 @@ footer p { margin: 4px 0; }
 .legal thead th { font: 700 13px var(--mono); color: var(--a, var(--neon-2)); background: rgba(181, 108, 255, .08); }
 .legal tbody th { font-weight: 600; color: var(--text); }
 .legal tbody tr:last-child th, .legal tbody tr:last-child td { border-bottom: 0; }
+
+/* Sprachumschalter DE/EN */
+.lang { flex: none; display: flex; border: 1px solid var(--line); font: 700 13px var(--mono); }
+.lang a { padding: 5px 9px; color: var(--muted); text-decoration: none; transition: color .2s, background .2s; }
+.lang a:hover { color: #fff; background: rgba(181,108,255,.14); }
+.lang a[aria-current] { color: #fff; background: rgba(181,108,255,.28); }
+.top > nav { margin-left: auto; }
+@media (max-width: 420px) { .lang a { padding: 5px 6px; font-size: 12px; } }
