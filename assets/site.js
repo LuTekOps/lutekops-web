@@ -4,7 +4,8 @@
   root.classList.add("js");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  console.log("%c LuTekOps %c Neugierig? Gefällt uns. → kontakt@lutekops.ch",
+  const hello = root.lang === "en" ? "Curious? We like that." : "Neugierig? Gefällt uns.";
+  console.log(`%c LuTekOps %c ${hello} → kontakt@lutekops.ch`,
     "background:#7a2cf0;color:#fff;font-weight:700;padding:3px 6px;border-radius:4px",
     "color:#b56cff");
 
