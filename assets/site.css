@@ -410,3 +410,6 @@ footer p { margin: 4px 0; }
 .lang a[aria-current] { color: #fff; background: rgba(181,108,255,.28); }
 .top > nav { margin-left: auto; }
 @media (max-width: 420px) { .lang a { padding: 5px 6px; font-size: 12px; } }
+
+/* Projektnamen im Menü gelb */
+.top nav a:is(.pk, .kb, .ne, .zo) { color: #fde047; }
